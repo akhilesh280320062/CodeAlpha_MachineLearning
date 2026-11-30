@@ -1,0 +1,5 @@
+Model,CV_ROC_AUC,Test_ROC_AUC,Test_PR_AUC,Accuracy,Precision_Good,Recall_Good,F1_Good,High_Risk_Recall_Bad,Best_Params
+Random Forest,0.8044,0.7901,0.8949,0.76,0.8151,0.85,0.8322,0.55,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 2, ""classifier__n_estimators"": 150}"
+Logistic Regression,0.795,0.7769,0.8774,0.75,0.8041,0.85,0.8264,0.5167,"{""classifier__C"": 0.1, ""classifier__class_weight"": null}"
+XGBoost,0.8035,0.7676,0.8767,0.74,0.7933,0.85,0.8207,0.4833,"{""classifier__learning_rate"": 0.05, ""classifier__max_depth"": 3, ""classifier__n_estimators"": 200, ""classifier__subsample"": 0.8}"
+Decision Tree,0.7663,0.741,0.8389,0.75,0.7647,0.9286,0.8387,0.3333,"{""classifier__class_weight"": null, ""classifier__max_depth"": 3, ""classifier__min_samples_leaf"": 10}"

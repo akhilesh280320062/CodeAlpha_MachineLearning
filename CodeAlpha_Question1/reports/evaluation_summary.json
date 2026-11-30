@@ -1,0 +1,250 @@
+{
+  "dataset": {
+    "name": "Statlog German Credit Dataset (OpenML credit-g)",
+    "total_rows": 1000,
+    "train_rows": 800,
+    "test_rows": 200,
+    "positive_class": "good (Creditworthy = 1)",
+    "negative_class": "bad (High Risk = 0)",
+    "class_balance_good_pct": 70.0
+  },
+  "best_model": "Random Forest",
+  "best_model_path": "C:\\Users\\AKHILESH G\\OneDrive\\Desktop\\CodeAlpha\\CodeAlpha_Question1\\models\\best_credit_scoring_model.joblib",
+  "optimal_cv_threshold": {
+    "threshold": 0.42,
+    "accuracy": 0.76,
+    "precision_good": 0.7771,
+    "recall_good": 0.9214,
+    "f1_good": 0.8431,
+    "high_risk_recall_bad": 0.3833
+  },
+  "models": {
+    "Logistic Regression": {
+      "cv_roc_auc": 0.795,
+      "test_roc_auc": 0.7769,
+      "test_pr_auc": 0.8774,
+      "accuracy": 0.75,
+      "precision": 0.8041,
+      "recall": 0.85,
+      "f1_score": 0.8264,
+      "classification_report": {
+        "High Risk (bad)": {
+          "precision": 0.5961538461538461,
+          "recall": 0.5166666666666667,
+          "f1-score": 0.5535714285714286,
+          "support": 60.0
+        },
+        "Creditworthy (good)": {
+          "precision": 0.8040540540540541,
+          "recall": 0.85,
+          "f1-score": 0.8263888888888888,
+          "support": 140.0
+        },
+        "accuracy": 0.75,
+        "macro avg": {
+          "precision": 0.7001039501039501,
+          "recall": 0.6833333333333333,
+          "f1-score": 0.6899801587301587,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.7416839916839916,
+          "recall": 0.75,
+          "f1-score": 0.7445436507936507,
+          "support": 200.0
+        }
+      },
+      "best_params": {
+        "classifier__C": 0.1,
+        "classifier__class_weight": null
+      }
+    },
+    "Decision Tree": {
+      "cv_roc_auc": 0.7663,
+      "test_roc_auc": 0.741,
+      "test_pr_auc": 0.8389,
+      "accuracy": 0.75,
+      "precision": 0.7647,
+      "recall": 0.9286,
+      "f1_score": 0.8387,
+      "classification_report": {
+        "High Risk (bad)": {
+          "precision": 0.6666666666666666,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4444444444444444,
+          "support": 60.0
+        },
+        "Creditworthy (good)": {
+          "precision": 0.7647058823529411,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.8387096774193549,
+          "support": 140.0
+        },
+        "accuracy": 0.75,
+        "macro avg": {
+          "precision": 0.7156862745098038,
+          "recall": 0.6309523809523809,
+          "f1-score": 0.6415770609318996,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.7352941176470589,
+          "recall": 0.75,
+          "f1-score": 0.7204301075268817,
+          "support": 200.0
+        }
+      },
+      "best_params": {
+        "classifier__class_weight": null,
+        "classifier__max_depth": 3,
+        "classifier__min_samples_leaf": 10
+      }
+    },
+    "Random Forest": {
+      "cv_roc_auc": 0.8044,
+      "test_roc_auc": 0.7901,
+      "test_pr_auc": 0.8949,
+      "accuracy": 0.76,
+      "precision": 0.8151,
+      "recall": 0.85,
+      "f1_score": 0.8322,
+      "classification_report": {
+        "High Risk (bad)": {
+          "precision": 0.6111111111111112,
+          "recall": 0.55,
+          "f1-score": 0.5789473684210527,
+          "support": 60.0
+        },
+        "Creditworthy (good)": {
+          "precision": 0.815068493150685,
+          "recall": 0.85,
+          "f1-score": 0.8321678321678322,
+          "support": 140.0
+        },
+        "accuracy": 0.76,
+        "macro avg": {
+          "precision": 0.713089802130898,
+          "recall": 0.7,
+          "f1-score": 0.7055576002944424,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.7538812785388128,
+          "recall": 0.76,
+          "f1-score": 0.7562016930437983,
+          "support": 200.0
+        }
+      },
+      "best_params": {
+        "classifier__class_weight": "balanced",
+        "classifier__max_depth": null,
+        "classifier__min_samples_leaf": 2,
+        "classifier__n_estimators": 150
+      }
+    },
+    "XGBoost": {
+      "cv_roc_auc": 0.8035,
+      "test_roc_auc": 0.7676,
+      "test_pr_auc": 0.8767,
+      "accuracy": 0.74,
+      "precision": 0.7933,
+      "recall": 0.85,
+      "f1_score": 0.8207,
+      "classification_report": {
+        "High Risk (bad)": {
+          "precision": 0.58,
+          "recall": 0.48333333333333334,
+          "f1-score": 0.5272727272727272,
+          "support": 60.0
+        },
+        "Creditworthy (good)": {
+          "precision": 0.7933333333333333,
+          "recall": 0.85,
+          "f1-score": 0.8206896551724138,
+          "support": 140.0
+        },
+        "accuracy": 0.74,
+        "macro avg": {
+          "precision": 0.6866666666666666,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6739811912225705,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.7293333333333334,
+          "recall": 0.74,
+          "f1-score": 0.7326645768025078,
+          "support": 200.0
+        }
+      },
+      "best_params": {
+        "classifier__learning_rate": 0.05,
+        "classifier__max_depth": 3,
+        "classifier__n_estimators": 200,
+        "classifier__subsample": 0.8
+      }
+    }
+  },
+  "top_15_features": [
+    {
+      "clean_name": "financial_stability_index",
+      "importance": 0.0779030295380088
+    },
+    {
+      "clean_name": "monthly_payment_estimate",
+      "importance": 0.06119476994311535
+    },
+    {
+      "clean_name": "checking_liquidity_score",
+      "importance": 0.054540185619806295
+    },
+    {
+      "clean_name": "credit_per_dependent",
+      "importance": 0.05106565888253439
+    },
+    {
+      "clean_name": "credit_per_existing_loan",
+      "importance": 0.049232102149005204
+    },
+    {
+      "clean_name": "installment_duration_product",
+      "importance": 0.04868253092690068
+    },
+    {
+      "clean_name": "credit_amount",
+      "importance": 0.046282883473028884
+    },
+    {
+      "clean_name": "checking_status_no checking",
+      "importance": 0.04482946327316877
+    },
+    {
+      "clean_name": "age",
+      "importance": 0.04381239532185936
+    },
+    {
+      "clean_name": "log_credit_amount",
+      "importance": 0.0435849952897608
+    },
+    {
+      "clean_name": "duration",
+      "importance": 0.043142395082768965
+    },
+    {
+      "clean_name": "credit_history_critical/other existing credit",
+      "importance": 0.0182022187525939
+    },
+    {
+      "clean_name": "checking_status_<0",
+      "importance": 0.01734195740058837
+    },
+    {
+      "clean_name": "residence_since",
+      "importance": 0.017140595604600305
+    },
+    {
+      "clean_name": "employment_stability_score",
+      "importance": 0.016822883308212844
+    }
+  ]
+}
